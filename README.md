@@ -45,7 +45,18 @@ Skills below are taken from languages, lockfiles and source in repositories I ow
 - **[Adtech intelligence terminal](https://github.com/melaniepreen/adtech-intelligence-terminal)** — Bloomberg-style marketing intelligence UI in React, Three.js and GSAP, with a mocked API layer ready to wire to a backend.
 - **[Meditation paper atlas](https://github.com/melaniepreen/brain-map-meditation-papers)** — PDF corpus pipeline: embeddings, UMAP, HDBSCAN clusters, and Obsidian notes for exploring a research collection.
 
-I also put together the participant dataset and starter pack for the [GirlsWhoML × PhysicsX Mars Hackathon](https://github.com/melaniepreen/mars-sim-girlswhomlphysicsx-hack).
+## Hackathons I've organised
+
+As Hackathon Lead at GirlsWhoML (since Feb 2026), I've run 5 hackathons across London, Oxford and Oslo: 3,000 registrations for 500 places, 75% average attendance, and around 80 project submissions.
+
+Built from scratch:
+- **PhysicsX Martian City**, with mentorship from PhysicsX ([starter pack](https://github.com/melaniepreen/mars-sim-girlswhomlphysicsx-hack))
+- **Oxford Hack × Lumina House** at Oxford Edge
+- **Project Motherboard**
+
+Partnered on:
+- **Nucleate antibody hack** in Oslo, with $20,000 of lab testing by Adaptyv for the winning antibody sequences
+- **XPRL "Decode & Detect"** with UKCBT
 
 ## Contact
 
